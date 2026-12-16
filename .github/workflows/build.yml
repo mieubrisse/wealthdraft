@@ -47,6 +47,9 @@ jobs:
 
       - run: scripts/build_and_run.sh
 
+      - name: List built JARs
+        run: ls -l build/libs
+
       - name: Stage release JAR
         if: startsWith(github.ref, 'refs/tags/')
         run: |
