@@ -59,4 +59,4 @@ Key Dependencies
 
 CI
 --
-CircleCI builds on PRs and publishes GitHub releases on semver tags (format: `X.Y.Z`). Config in `.circleci/config.yml`.
+GitHub Actions builds every branch except `master`/`develop`, and publishes GitHub releases on semver tags (format: `X.Y.Z`). Config in `.github/workflows/build.yml`.
