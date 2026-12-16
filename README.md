@@ -98,7 +98,7 @@ Written for Java 11, built with Gradle.
 * **[Immutables](https://immutables.github.io/)** generates the value types, with `@Value.Check` validators enforcing invariants at construction: bracket floors are unique, ratios fall within `[0,1]`, history dates aren't in the future.
 * **Custom Jackson deserializers** handle the parts that don't map cleanly onto types: tagged asset definitions, the filter language's structural type deduction, and the projection scenario inheritance unroller.
 * **67 unit tests** cover the tax calculators, filters, allocation math, and deserializers.
-* **CircleCI** builds every branch push outside `master` and `develop`, and publishes a fat JAR to GitHub Releases when a semver tag is pushed.
+* **GitHub Actions** builds every branch push outside `master` and `develop`, and publishes a fat JAR to GitHub Releases when a semver tag is pushed.
 
 Usage
 -----
@@ -136,7 +136,7 @@ The `gov-constants.yml` file holds the statutory numbers for each tax year: brac
 ./gradlew test    # run the test suite
 ```
 
-Releases are cut by pushing a semver tag (`X.Y.Z`), which triggers CircleCI to build and publish the JAR.
+Releases are cut by pushing a semver tag (`X.Y.Z`), which triggers GitHub Actions to build and publish the JAR.
 
 Project status
 --------------
